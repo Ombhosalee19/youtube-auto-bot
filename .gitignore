@@ -1,0 +1,38 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Environment variables (keep your API keys private!)
+.env
+
+# YouTube OAuth token (regenerates automatically)
+token.json
+
+# YouTube client secret (keep private!)
+client_secret.json
+client_secret.json.json
+
+# Generated output files
+output/
+logs/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Test files
+test_image.py
+test_tts.py
+test_build.py
+upload_result.txt
+upload_custom.py
